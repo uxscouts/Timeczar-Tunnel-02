@@ -1,0 +1,10 @@
+{
+  "name": "PHP + React Full-Stack",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "react",
+  "workspaceFolder": "/workspaces/Timeczar-Tunnel-02",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
+  "forwardPorts": [5173, 8000]
+}
